@@ -1,0 +1,45 @@
+.root{
+    -fx-font-family: "Segoe UI";
+}
+
+/* top header */
+
+.topbar{
+    -fx-background-color:#2f3542;
+}
+
+.title{
+    -fx-font-size:20px;
+    -fx-text-fill:white;
+    -fx-font-weight:bold;
+}
+
+/* sidebar */
+
+.sidebar{
+    -fx-background-color:#1e272e;
+}
+
+.menu{
+    -fx-text-fill:white;
+    -fx-font-size:15px;
+}
+
+/* section titles */
+
+.sectionTitle{
+    -fx-font-size:18px;
+    -fx-font-weight:bold;
+}
+
+/* buttons */
+
+.primaryButton{
+    -fx-background-color:#0984e3;
+    -fx-text-fill:white;
+}
+
+.generateButton{
+    -fx-background-color:#00b894;
+    -fx-text-fill:white;
+}

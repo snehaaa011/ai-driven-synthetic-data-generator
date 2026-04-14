@@ -1,0 +1,63 @@
+xml<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+
+<?import javafx.scene.control.*?>
+
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER"
+   xmlns="http://javafx.com/javafx/17"
+   xmlns:fx="http://javafx.com/fxml"
+   fx:controller="aidatasynthesizer.com.rujula.PrimaryController">
+
+<!-- ✅ FIXED PADDING -->
+<padding>
+    <Insets top="20" right="20" bottom="20" left="20"/>
+</padding>
+
+<!-- TITLE -->
+<Label text="AI Relational Data Synthesizer"
+       style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+<!-- DATABASE CONFIG -->
+<GridPane hgap="10" vgap="10">
+
+    <Label text="DB URL:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+    <TextField fx:id="urlField"
+               promptText="jdbc:mysql://localhost:3306/ai_data_synthesizer"
+               GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+    <Label text="Username:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+    <TextField fx:id="usernameField"
+               GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+    <Label text="Password:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+    <PasswordField fx:id="passwordField"
+                   GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+    <Label text="Rows:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+    <TextField fx:id="rowsField"
+               promptText="Enter number of rows"
+               GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+</GridPane>
+
+<HBox spacing="10">
+    <Button text="Connect Database" onAction="#handleConnect"/>
+    <Button text="Generate Data" onAction="#handleGenerate"/>
+</HBox>
+
+<Label text="AI Prompt (Optional):"/>
+<TextArea fx:id="promptField"
+          prefHeight="80"
+          promptText="Example: Insert 5 users, Add students, Update data..." />
+
+<Label text="Output:"/>
+<TextArea fx:id="outputArea"
+          prefHeight="150"
+          editable="false"/>
+
+<ProgressBar fx:id="progressBar" prefWidth="300"/>
+
+</VBox>
